@@ -19,3 +19,15 @@
     });
   });
 })();
+
+// Parallax: cada capa con data-parallax se mueve a su propia velocidad.
+document.addEventListener('DOMContentLoaded', function () {
+  var capas = [].slice.call(document.querySelectorAll('[data-parallax]'));
+  var quieto = matchMedia('(prefers-reduced-motion: reduce)'), pedido = false;
+  function mover() {
+    pedido = false;
+    capas.forEach(function (c) { c.style.translate = quieto.matches ? '' : '0 ' + (scrollY * Number(c.dataset.parallax)).toFixed(1) + 'px'; });
+  }
+  addEventListener('scroll', function () { if (!pedido) { pedido = true; requestAnimationFrame(mover); } }, { passive: true });
+  mover();
+});
