@@ -1,128 +1,14 @@
 <!doctype html>
-<html lang="es" data-idioma="es">
+<html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Estrena — Sube una vez. Estrena en todas partes.</title>
-  <meta name="description" content="Estrena es una app de escritorio para creadores: sube un video una vez y prográmalo en YouTube, Facebook, Instagram y TikTok.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff7a45'/%3E%3Cstop offset='1' stop-color='%23ee2a7b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Cpath d='M12 9.5v13l11-6.5-11-6.5Z' fill='%23fff'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="sitio.css">
-  <script src="sitio.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estrena</title>
+<link rel="canonical" href="https://bejewelled-tanuki-496be0.netlify.app/">
+<meta http-equiv="refresh" content="0; url=https://bejewelled-tanuki-496be0.netlify.app/">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1a35d8;color:#fff;font:600 1.2rem/1.6 system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}a{color:#fff}</style>
 </head>
 <body>
-  <header class="cabecera">
-    <div class="ancho">
-      <a class="marca" href="index.html">
-        <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><defs><linearGradient id="logo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a45"/><stop offset="1" stop-color="#ee2a7b"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#logo)"/><path d="M12 9.5v13l11-6.5-11-6.5Z" fill="#fff"/></svg>
-        Estrena
-      </a>
-      <nav>
-        <a class="ocultable" href="#funciones"><span lang="es">Funciones</span><span lang="en">Features</span></a>
-        <a class="ocultable" href="#redes"><span lang="es">Redes</span><span lang="en">Networks</span></a>
-        <a class="ocultable" href="#preguntas"><span lang="es">Preguntas</span><span lang="en">FAQ</span></a>
-        <a href="privacidad.html"><span lang="es">Política de privacidad</span><span lang="en">Privacy Policy</span></a>
-        <a href="terminos.html"><span lang="es">Condiciones del servicio</span><span lang="en">Terms of Service</span></a>
-        <button class="idioma" id="idioma" type="button">English</button>
-      </nav>
-    </div>
-  </header>
-
-  <div class="malla" aria-hidden="true"><i data-parallax="-.05"></i><i data-parallax="-.09"></i><i data-parallax="-.03"></i></div>
-  <main>
-    <div class="ancho">
-      <div class="bento-inicio">
-        <div class="heroe">
-          <div class="heroe-capa" data-parallax="-.10" aria-hidden="true"><i class="nube a"></i><i class="nube b"></i><i class="nube c"></i></div>
-          <img class="heroe-objeto" data-parallax=".10" src="img/play.webp" alt="" width="640" height="640">
-          <div class="heroe-texto">
-            <h1><span lang="es">Sube una vez.<br><em>Estrena</em> en todas partes.</span><span lang="en">Upload once.<br><em>Premiere</em> everywhere.</span></h1>
-            <p lang="es">Estrena es una app de escritorio para creadores de video. Escribes el texto, eliges la hora y tus cuentas, y Estrena lo publica en YouTube, Facebook, Instagram y TikTok.</p><p lang="en">Estrena is a desktop app for video creators. Write the caption, pick the time and your accounts, and Estrena publishes it to YouTube, Facebook, Instagram and TikTok.</p>
-            <div class="botones">
-              <a class="btn blanco" href="#obtener"><span lang="es">Obtener Estrena</span><span lang="en">Get Estrena</span></a>
-              <a class="btn cristal" href="#como"><span lang="es">Cómo funciona</span><span lang="en">How it works</span></a>
-            </div>
-          </div>
-        </div>
-        <div class="caja viva b-hora"><img class="objeto" src="img/reloj.webp" alt="" width="320" height="320" loading="lazy"><div><h3><span lang="es">A la hora que elijas</span><span lang="en">At the time you choose</span></h3><p lang="es">Con una hora distinta por cuenta, si quieres.</p><p lang="en">With a different time per account, if you like.</p></div></div>
-        <div class="caja b-logos"><div class="logos"><img src="img/youtube.svg" alt="YouTube" width="48" height="48"><img src="img/facebook.png" alt="Facebook" width="48" height="48"><img src="img/instagram.png" alt="Instagram" width="48" height="48"><img src="img/tiktok.png" alt="TikTok" width="48" height="48"></div><div><h3><span lang="es">Cuatro redes, un solo video</span><span lang="en">Four networks, one video</span></h3></div></div>
-        <div class="caja tinta b-ia"><img class="objeto" src="img/estrella.webp" alt="" width="320" height="320" loading="lazy"><div><h3><span lang="es">Etiqueta de IA</span><span lang="en">AI label</span></h3><p lang="es">La marcas una vez.</p><p lang="en">Mark it once.</p></div></div>
-      </div>
-    </div>
-
-    <section id="funciones"><div class="ancho">
-      <h2><span lang="es">Todo lo que necesitas para publicar <em>a tiempo</em></span><span lang="en">Everything you need to post <em>on time</em></span></h2>
-      <p class="entrada" lang="es">Hecho para quien publica series y episodios en varias redes y no quiere repetir el mismo trabajo en cada una.</p>
-      <p class="entrada" lang="en">Built for creators who publish series and episodes on several networks and do not want to repeat the same work on each one.</p>
-      <div class="bento">
-        <div class="caja grande f-cal"><img class="objeto" src="img/calendario.webp" alt="" width="320" height="320" loading="lazy"><div><h3><span lang="es">Lista y calendario</span><span lang="en">Queue and calendar</span></h3><p lang="es">Ves lo programado, lo publicado y lo que falló, con su enlace. Cambias la hora o cancelas cuando quieras.</p><p lang="en">See what is scheduled, published or failed, with its link. Change the time or cancel whenever you want.</p></div></div>
-        <div class="caja lila f-video"><img class="objeto" src="img/claqueta.webp" alt="" width="320" height="320" loading="lazy"><div><h3><span lang="es">Un solo video</span><span lang="en">One upload</span></h3><p lang="es">Eliges el archivo una vez. Se envía el original, sin recomprimir.</p><p lang="en">Pick the file once. The original file is sent, with no re-encoding.</p></div></div>
-        <div class="caja f-hist"><img class="objeto" src="img/historia.webp" alt="" width="320" height="320" loading="lazy"><div><h3><span lang="es">Historias</span><span lang="en">Stories</span></h3><p lang="es">Una foto o un video corto, a tus historias de Facebook e Instagram.</p><p lang="en">A photo or a short video, to your Facebook and Instagram stories.</p></div></div>
-        <div class="caja f-vista"><img class="objeto" src="img/tarjetas.webp" alt="" width="320" height="320" loading="lazy"><div><h3><span lang="es">Vista previa</span><span lang="en">Preview</span></h3><p lang="es">Ves tu video y tu texto antes de publicar. Nada se envía sin que tú lo confirmes.</p><p lang="en">See your video and caption before posting. Nothing is sent until you confirm.</p></div></div>
-        <div class="caja tinta f-datos"><img class="objeto" src="img/candado.webp" alt="" width="320" height="320" loading="lazy"><div><h3><span lang="es">Tus datos, en tu equipo</span><span lang="en">Your data stays with you</span></h3><p lang="es">Estrena funciona en tu computadora. Tus permisos y tus videos no pasan por servidores nuestros.</p><p lang="en">Estrena runs on your computer. Your permissions and your videos never pass through our servers.</p></div></div>
-      </div>
-    </div></section>
-
-    <section id="como"><div class="ancho">
-      <h2><span lang="es">Listo en <em>tres pasos</em></span><span lang="en">Ready in <em>three steps</em></span></h2>
-      <ol class="pasos">
-        <li><img class="objeto" src="img/eslabones.webp" alt="" width="320" height="320" loading="lazy"><h3><span lang="es">Conecta tus cuentas</span><span lang="en">Connect your accounts</span></h3><p lang="es">Inicias sesión en cada red desde su página oficial y le das permiso a Estrena. Puedes retirarlo cuando quieras.</p><p lang="en">Sign in to each network on its official page and grant Estrena permission. You can revoke it at any time.</p></li>
-        <li><img class="objeto" src="img/claqueta.webp" alt="" width="320" height="320" loading="lazy"><h3><span lang="es">Prepara la publicación</span><span lang="en">Prepare the post</span></h3><p lang="es">Subes el video, escribes el texto y eliges, para cada red, las opciones que esa red ofrece.</p><p lang="en">Upload the video, write the caption and choose, for each network, the options that network offers.</p></li>
-        <li><img class="objeto" src="img/avion.webp" alt="" width="320" height="320" loading="lazy"><h3><span lang="es">Programa o publica</span><span lang="en">Schedule or post</span></h3><p lang="es">Estrena envía el video a la hora que elegiste y te muestra el estado y el enlace de cada publicación.</p><p lang="en">Estrena sends the video at the time you chose and shows you the status and link of every post.</p></li>
-      </ol>
-    </div></section>
-
-    <section id="redes"><div class="ancho">
-      <h2><span lang="es">Qué hace en <em>cada red</em></span><span lang="en">What it does on <em>each network</em></span></h2>
-      <p class="entrada" lang="es">Estrena usa las vías oficiales de cada plataforma y solo pide los permisos que necesita para publicar tu contenido.</p>
-      <p class="entrada" lang="en">Estrena uses each platform's official API and only requests the permissions it needs to publish your content.</p>
-      <div class="rejilla redes">
-        <div class="tarjeta r-tiktok"><img class="logo-red" src="img/tiktok.png" alt="" width="52" height="52" loading="lazy"><h3>TikTok</h3>
-          <ul lang="es"><li>Inicias sesión con TikTok y ves con qué cuenta vas a publicar.</li><li>Eliges tú quién puede ver el video. No hay una opción marcada de antemano.</li><li>Decides si permites comentarios, dúos y Stitch.</li><li>Puedes declarar contenido comercial y contenido hecho con IA.</li><li>También puedes enviarlo como borrador y terminarlo en TikTok.</li></ul>
-          <ul lang="en"><li>Log in with TikTok and see which account you are posting to.</li><li>You choose who can view the video. No option is selected in advance.</li><li>You decide whether to allow comments, Duets and Stitches.</li><li>You can disclose commercial content and AI-generated content.</li><li>You can also send it as a draft and finish it in TikTok.</li></ul>
-        </div>
-        <div class="tarjeta r-youtube"><img class="logo-red" src="img/youtube.svg" alt="" width="52" height="52" loading="lazy"><h3>YouTube</h3>
-          <ul lang="es"><li>Sube el video a tu canal con título y descripción.</li><li>YouTube lo publica a la hora programada.</li><li>Declara el contenido alterado o sintético cuando lo indicas.</li></ul>
-          <ul lang="en"><li>Uploads the video to your channel with a title and description.</li><li>YouTube publishes it at the scheduled time.</li><li>Discloses altered or synthetic content when you say so.</li></ul>
-        </div>
-        <div class="tarjeta r-facebook"><img class="logo-red" src="img/facebook.png" alt="" width="52" height="52" loading="lazy"><h3>Facebook</h3>
-          <ul lang="es"><li>Publica Reels en las páginas que administras.</li><li>Facebook los publica a la hora programada.</li><li>Lleva la etiqueta de contenido hecho con IA.</li><li>También publica historias y fotos.</li></ul>
-          <ul lang="en"><li>Publishes Reels to the Pages you manage.</li><li>Facebook publishes them at the scheduled time.</li><li>Carries the AI-generated content label.</li><li>Also publishes stories and photos.</li></ul>
-        </div>
-        <div class="tarjeta r-instagram"><img class="logo-red" src="img/instagram.png" alt="" width="52" height="52" loading="lazy"><h3>Instagram</h3>
-          <ul lang="es"><li>Publica Reels e historias en tu cuenta profesional.</li><li>Lleva la etiqueta de contenido hecho con IA.</li></ul>
-          <ul lang="en"><li>Publishes Reels and stories to your professional account.</li><li>Carries the AI-generated content label.</li></ul>
-        </div>
-      </div>
-    </div></section>
-
-    <section id="preguntas"><div class="ancho">
-      <h2><span lang="es">Preguntas <em>frecuentes</em></span><span lang="en">Frequently asked <em>questions</em></span></h2>
-      <details><summary><span lang="es">¿Dónde se guardan mis videos y mis permisos?</span><span lang="en">Where are my videos and permissions stored?</span></summary><p lang="es">En tu propia computadora. Estrena no tiene servidores que reciban tus videos ni tus permisos. El video viaja directamente de tu equipo a la red que elegiste.</p><p lang="en">On your own computer. Estrena has no servers that receive your videos or your permissions. The video goes straight from your machine to the network you chose.</p></details>
-      <details><summary><span lang="es">¿Estrena cambia mi video o le añade marcas?</span><span lang="en">Does Estrena change my video or add branding?</span></summary><p lang="es">No. Envía el archivo original. No añade logotipos, marcas de agua ni texto promocional.</p><p lang="en">No. It sends the original file. It adds no logos, watermarks or promotional text.</p></details>
-      <details><summary><span lang="es">¿Puedo quitarle el permiso?</span><span lang="en">Can I revoke its access?</span></summary><p lang="es">Sí, en cualquier momento: desde la propia app, con el botón "Quitar", y desde los ajustes de seguridad de cada red. Lo explicamos en la <a href="privacidad.html">Política de privacidad</a>.</p><p lang="en">Yes, at any time: inside the app with the "Remove" button, and from each network's security settings. See the <a href="privacidad.html">Privacy Policy</a>.</p></details>
-      <details><summary><span lang="es">¿Tiene que estar encendida mi computadora?</span><span lang="en">Does my computer need to be on?</span></summary><p lang="es">Para YouTube y Facebook, solo al programar: ellos publican a la hora. Para Instagram, TikTok y las historias, sí debe estar encendida a la hora de publicar.</p><p lang="en">For YouTube and Facebook, only when you schedule: they publish at the set time. For Instagram, TikTok and stories, it must be on at posting time.</p></details>
-      <details><summary><span lang="es">¿En qué sistemas funciona?</span><span lang="en">Which systems does it run on?</span></summary><p lang="es">Hoy funciona en macOS.</p><p lang="en">It currently runs on macOS.</p></details>
-    </div></section>
-
-    <div class="ancho">
-      <div class="cierre" id="obtener">
-        <img class="objeto" src="img/ok.webp" alt="" width="320" height="320" loading="lazy">
-        <h2><span lang="es">Obtener Estrena</span><span lang="en">Get Estrena</span></h2>
-        <p lang="es">Estrena se entrega como app de escritorio para macOS. Escríbenos y te enviamos la app con las instrucciones de instalación.</p>
-        <p lang="en">Estrena is delivered as a desktop app for macOS. Write to us and we will send you the app with installation instructions.</p>
-        <div class="botones"><a class="btn lleno" href="mailto:ultra.paul001@gmail.com">ultra.paul001@gmail.com</a></div>
-      </div>
-    </div>
-  </main>
-
-  <footer class="pie">
-    <div class="ancho">
-      <span>Estrena</span>
-      <a href="privacidad.html"><span lang="es">Política de privacidad</span><span lang="en">Privacy Policy</span></a>
-      <a href="terminos.html"><span lang="es">Condiciones del servicio</span><span lang="en">Terms of Service</span></a>
-      <a href="mailto:ultra.paul001@gmail.com"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
-      <span class="derechos">© 2026 Paul Alexander Betancourt</span>
-    </div>
-  </footer>
+<p>Estrena ahora está aquí:<br><span lang="en">Estrena has moved here:</span><br><a href="https://bejewelled-tanuki-496be0.netlify.app/">bejewelled-tanuki-496be0.netlify.app</a></p>
 </body>
 </html>
